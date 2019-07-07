@@ -7,8 +7,10 @@
 3. Download the midiXParser library here [midiXParser](https://github.com/TheKikGen/midiXparser/archive/master.zip) then unzip in a midiXParser directory.
 4. Modify the makefile to change the name of the MIDI device, and adjust dependancies directories if needed
 
-To get help, use 'make mdkhelp'.
 To make for uno, use 'make uno'.
+
+To get help, use 'make mdkhelp'.
+
 
 
 
