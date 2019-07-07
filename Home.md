@@ -7,7 +7,7 @@
 3. Download the midiXParser library https://github.com/TheKikGen/midiXparser/archive/master.zip then unzip in a midiXParser directory.
 4. Download the last LUFA library https://github.com/abcminiuser/lufa/archive/master.zip then unzip files in a LUFA directory. 
 5. Modify the makefile in the USBMidiklik directory to change the name of the MIDI device, and adjust dependancies directories if needed
-6. To make for uno, use 'make uno'.
+6. To build for uno, use 'make uno'.
 
 To get help, use 'make mdkhelp'.
 
