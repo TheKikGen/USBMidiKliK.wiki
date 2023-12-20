@@ -3,11 +3,13 @@
 ## How to compile the firmware
 
 1. You must have the WINAVR or gcc-avr installed on your computer.
-2. Download the USBMidiKlik source code https://github.com/TheKikGen/USBMidiKliK/archive/master.zip then unzip files in a directory. 
-3. Download the midiXParser library https://github.com/TheKikGen/midiXparser/archive/master.zip then unzip in a midiXParser directory.
-4. Download the last LUFA library https://github.com/abcminiuser/lufa/archive/master.zip then unzip files in a LUFA directory. 
-5. Modify the makefile in the USBMidiklik directory to change the name of the MIDI device, and adjust dependancies directories if needed
-6. To build for uno, use 'make uno'.
+
+`sudo apt-get install gcc-avr binutils-avr avr-libc gdb-avr avrdude`
+
+2. Clone the USBMidiKlik source code and its submodules lufa and midiXparser : 
+`git clone --recurse-submodules https://github.com/TheKikGen/USBMidiKliK`
+
+3. To build for uno, use 'make uno'.
 
 To get help, use 'make mdkhelp'.
 
